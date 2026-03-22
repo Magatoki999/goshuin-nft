@@ -1,0 +1,15 @@
+{
+  "name": "御朱印インボイスNFT #2 雲外蒼天",
+  "description": "飛梅天満宮への参拝記録。雨の日の希望に満ちた参拝を証明するインボイスNFTです。",
+  "image": "ipfs://bafybeihljyb3sh7uqf2kiiee574emyd3o7mfkunhr2wfhdecpdozqol2ga",
+  "attributes": [
+    { "trait_type": "神社", "value": "飛梅天満宮" },
+    { "trait_type": "参拝日", "value": "令和七年三月二十日" },
+    { "trait_type": "天気", "value": "雨" },
+    { "trait_type": "時間帯", "value": "黄昏時" },
+    { "trait_type": "ご利益", "value": "厄除開運" },
+    { "trait_type": "奉納金額", "value": "500円" },
+    { "trait_type": "言語", "value": "日本語" },
+    { "trait_type": "称号", "value": "雲外蒼天" }
+  ]
+}

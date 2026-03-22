@@ -1,0 +1,15 @@
+{
+  "name": "御朱印インボイスNFT #3 不撓不屈",
+  "description": "飛梅天満宮への参拝記録。雪の日の不屈の参拝を証明するインボイスNFTです。",
+  "image": "ipfs://bafybeiebgib4vkt4re3ywwqdw77jncwp4znxgquwoxwrqijtlqrwzzof44",
+  "attributes": [
+    { "trait_type": "神社", "value": "飛梅天満宮" },
+    { "trait_type": "参拝日", "value": "令和七年三月二十日" },
+    { "trait_type": "天気", "value": "雪" },
+    { "trait_type": "時間帯", "value": "月明かり" },
+    { "trait_type": "ご利益", "value": "無病息災" },
+    { "trait_type": "奉納金額", "value": "500円" },
+    { "trait_type": "言語", "value": "日本語" },
+    { "trait_type": "称号", "value": "不撓不屈" }
+  ]
+}

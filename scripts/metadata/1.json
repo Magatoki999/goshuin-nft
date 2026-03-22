@@ -1,0 +1,15 @@
+{
+  "name": "御朱印インボイスNFT #1 疾風迅雷",
+  "description": "飛梅天満宮への参拝記録。晴れの日の力強い参拝を証明するインボイスNFTです。",
+  "image": "ipfs://bafybeigbxuy6vnqlljtn53w2ln3vepqtvkg652cymwfsihjs2qeudqrpee",
+  "attributes": [
+    { "trait_type": "神社", "value": "飛梅天満宮" },
+    { "trait_type": "参拝日", "value": "令和七年三月二十日" },
+    { "trait_type": "天気", "value": "晴れ" },
+    { "trait_type": "時間帯", "value": "白日" },
+    { "trait_type": "ご利益", "value": "心願成就" },
+    { "trait_type": "奉納金額", "value": "500円" },
+    { "trait_type": "言語", "value": "日本語" },
+    { "trait_type": "称号", "value": "疾風迅雷" }
+  ]
+}
